@@ -1,6 +1,5 @@
 import poster from "../img/title.png";
 import Head from "../img/nobglogo.PNG";
-import Helmet from "react-helmet";
 import Metas from "./metas";
 
 const Home = () => {
